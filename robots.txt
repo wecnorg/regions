@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://regions.wecn.org/sitemap.xml
+Sitemap: https://regions.wecn.org/sitemap-en.xml
